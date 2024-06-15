@@ -1,9 +1,11 @@
 {
-    "block-tallplant-coopersreed-*-growing-*": "Sprouting Cooper's Reed",
-    "block-tallplant-papyrus-*": "Sprouting Papyrus",
-    "item-halvedcattailroot": "Split Cattail Root",
-    "blockhelp-growing-reeds-harvest": "Reed Is Growing, Unharvestable",
-    "atwatersedge:item-vegetable-cookedhalvedpapyrusroot": "Roasted Half Papyrus Root",
-    "item-vegetable-cookedhalvedcattailroot": "Roasted Half Cattail Root",
-    "item-halvedpapyrusroot": "Split Papyrus Root"
+  "item-vegetable-cookedhalvedcattailroot": "Cooked halved cattail root",
+  "item-vegetable-cookedhalvedpapyrusroot": "Cooked halved papyrus root",
+  "item-halvedcattailroot": "Halved cattail root",
+  "item-halvedpapyrusroot": "Halved papyrus root",
+  "block-tallplant-coopersreed-land-growing-free": "Sprouting cooper's reed",
+  "block-tallplant-coopersreed-ice-growing-free": "Sprouting cooper's reed",
+  "block-tallplant-papyrus-land-growing-free": "Sprouting papyrus",
+  "block-tallplant-papyrus-ice-growing-free": "Sprouting papyrus",
+  "blockhelp-growing-reeds-harvest": "Cannot be harvested"
 }

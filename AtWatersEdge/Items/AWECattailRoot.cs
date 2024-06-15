@@ -1,4 +1,5 @@
-﻿using System;
+﻿using AtWatersEdge.Util;
+using System;
 using Vintagestory.API.Client;
 using Vintagestory.API.Common;
 using Vintagestory.API.Util;
@@ -16,18 +17,19 @@ namespace atwatersedge.Items
 				base.OnHeldInteractStart(itemslot, byEntity, blockSel, entitySel, firstEvent, ref handHandling);
 				return;
 			}
-			bool flag = byEntity.World.BlockAccessor.GetBlock(blockSel.Position.AddCopy(blockSel.Face), 2).LiquidCode == "water";
+			bool flag = (byEntity.World.BlockAccessor.GetBlock(blockSel.Position.AddCopy(blockSel.Face), 2).LiquidCode == "water" || AtWatersEdgeConfig.Current.allowPlantOnLand) && byEntity.World.BlockAccessor.GetBlock(blockSel.Position.AddCopy(blockSel.Face, 2)).BlockMaterial == EnumBlockMaterial.Air;
+			string type = byEntity.World.BlockAccessor.GetBlock(blockSel.Position.AddCopy(blockSel.Face), 2).LiquidCode == "water" ? "water" : "land";
 			bool flag2 = false;
 			Block block = null;
 			string a = itemslot.Itemstack.Collectible.FirstCodePart(0);
 			if ((a == "halvedcattailroot" || a == "cattailroot") && flag)
 			{
-				block = this.api.World.GetBlock(new AssetLocation("atwatersedge", "tallplant-coopersreed-water-growing-free"));
+				block = this.api.World.GetBlock(new AssetLocation("atwatersedge", "tallplant-coopersreed-" + type + "-growing-free"));
 				flag2 = true;
 			}
 			else if ((a == "halvedpapyrusroot" || a == "papyrusroot") && flag)
 			{
-				block = this.api.World.GetBlock(new AssetLocation("atwatersedge", "tallplant-papyrus-water-growing-free"));
+				block = this.api.World.GetBlock(new AssetLocation("atwatersedge", "tallplant-papyrus-" + type + "-growing-free"));
 				flag2 = true;
 			}
 			if (!flag2)
@@ -61,7 +63,7 @@ namespace atwatersedge.Items
 				new WorldInteraction
 				{
 					HotKeyCode = "sneak",
-					ActionLangCode = "heldhelp-plant",
+					ActionLangCode = "game:heldhelp-plant",
 					MouseButton = EnumMouseButton.Right
 				}
 			}.Append(base.GetHeldInteractionHelp(inSlot));

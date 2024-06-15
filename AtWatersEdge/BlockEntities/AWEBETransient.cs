@@ -4,6 +4,7 @@ using System.Collections.Generic;
 using System.Text;
 using Vintagestory.API.Common;
 using Vintagestory.API.Datastructures;
+using Vintagestory.API.Util;
 using Vintagestory.GameContent;
 
 namespace AtWatersEdge.BlockEntities
@@ -117,52 +118,52 @@ namespace AtWatersEdge.BlockEntities
 			}
 		}
 
-		// Token: 0x0600014E RID: 334 RVA: 0x0000FD60 File Offset: 0x0000DF60
-		public void tryTransition(string toCode)
-		{
-			Block block = this.Api.World.BlockAccessor.GetBlock(this.Pos);
-			if (block.Attributes == null)
-			{
-				return;
-			}
-			string text = this.props.ConvertFrom;
-			if (text == null || toCode == null)
-			{
-				return;
-			}
-			if (text.IndexOf(":") == -1)
-			{
-				text = block.Code.Domain + ":" + text;
-			}
-			if (toCode.IndexOf(":") == -1)
-			{
-				toCode = block.Code.Domain + ":" + toCode;
-			}
-			if (text == null || !toCode.Contains("*"))
-			{
-				Block block2 = this.Api.World.GetBlock(new AssetLocation(toCode));
-				if (block2 == null)
-				{
-					return;
-				}
-				this.Api.World.BlockAccessor.SetBlock(block2.BlockId, this.Pos);
-				return;
-			}
-			else
-			{
-				AssetLocation blockCode = block.WildCardReplace(new AssetLocation(text), new AssetLocation(toCode));
-				Block block2 = this.Api.World.GetBlock(blockCode);
-				if (block2 == null)
-				{
-					return;
-				}
-				this.Api.World.BlockAccessor.SetBlock(block2.BlockId, this.Pos);
-				return;
-			}
-		}
+        // Token: 0x0600014E RID: 334 RVA: 0x0000FD60 File Offset: 0x0000DF60
+        public void tryTransition(string toCode)
+        {
+            Block block = this.Api.World.BlockAccessor.GetBlock(this.Pos);
+            if (block.Attributes == null)
+            {
+                return;
+            }
+            string fromCode = this.props.ConvertFrom;
+            if (fromCode == null || toCode == null)
+            {
+                return;
+            }
+            if (fromCode.IndexOf(":") == -1)
+            {
+                fromCode = block.Code.Domain + ":" + fromCode;
+            }
+            if (toCode.IndexOf(":") == -1)
+            {
+                toCode = block.Code.Domain + ":" + toCode;
+            }
+            if (fromCode == null || !toCode.Contains("*"))
+            {
+                Block tblock = this.Api.World.GetBlock(new AssetLocation(toCode));
+                if (tblock == null)
+                {
+                    return;
+                }
+                this.Api.World.BlockAccessor.SetBlock(tblock.BlockId, this.Pos);
+                return;
+            }
+            else
+            {
+                AssetLocation blockCode = block.Code.WildCardReplace(new AssetLocation(fromCode), new AssetLocation(toCode));
+                Block tblock = this.Api.World.GetBlock(blockCode);
+                if (tblock == null)
+                {
+                    return;
+                }
+                this.Api.World.BlockAccessor.SetBlock(tblock.BlockId, this.Pos);
+                return;
+            }
+        }
 
-		// Token: 0x0600014F RID: 335 RVA: 0x0000FE88 File Offset: 0x0000E088
-		public override void FromTreeAttributes(ITreeAttribute tree, IWorldAccessor worldForResolving)
+        // Token: 0x0600014F RID: 335 RVA: 0x0000FE88 File Offset: 0x0000E088
+        public override void FromTreeAttributes(ITreeAttribute tree, IWorldAccessor worldForResolving)
 		{
 			base.FromTreeAttributes(tree, worldForResolving);
 			this.transitionHoursLeft = tree.GetDouble("transitionHoursLeft", 0.0);

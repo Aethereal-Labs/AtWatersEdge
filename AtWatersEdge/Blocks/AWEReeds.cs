@@ -14,8 +14,8 @@ namespace AtWatersEdge.Blocks
     class AWEReeds : BlockReeds
     {
         WorldInteraction[] interactions = null;
-        string climateColorMapInt;
-        string seasonColorMapInt;
+        //string climateColorMapInt;
+        //string seasonColorMapInt;
 
         private int habitat = EnumReedsHabitat.Land;
 
@@ -41,7 +41,7 @@ namespace AtWatersEdge.Blocks
                     }
                 }
                 return new WorldInteraction[] {
-                        new WorldInteraction()
+                        new()
                         {
                             ActionLangCode = "blockhelp-reeds-harvest",
                             MouseButton = EnumMouseButton.Left,
@@ -59,7 +59,6 @@ namespace AtWatersEdge.Blocks
                 return false;
             }
 
-            Block block = world.BlockAccessor.GetBlock(blockSel.Position);
             Block blockToPlace = world.GetBlock(CodeWithVariant("state", "growing"));
 
             if (blockToPlace != null)
@@ -67,7 +66,7 @@ namespace AtWatersEdge.Blocks
                 if (CanPlantStay(world.BlockAccessor, blockSel.Position))
                 {
                     world.BlockAccessor.SetBlock(blockToPlace.BlockId, blockSel.Position);
-                    JsonObject blockAttr = world.BlockAccessor.GetBlock(blockSel.Position, 1).Attributes["transientProps"]["inGameHours"];
+                    //JsonObject blockAttr = world.BlockAccessor.GetBlock(blockSel.Position, 1).Attributes["transientProps"]["inGameHours"];
                     return true;
                 }
                 else
@@ -96,13 +95,13 @@ namespace AtWatersEdge.Blocks
                 BlockPos pos2 = pos.AddCopy(blockFacing);
                 return blockAccessor.GetBlock(pos2).CanAttachBlockAt(blockAccessor, this, pos2, blockFacing.Opposite, null);
             }
-            Block block = blockAccessor.GetBlock(pos.X, pos.Y - 1, pos.Z, 1);
+            Block block = blockAccessor.GetBlock(new BlockPos(pos.X, pos.Y - 1, pos.Z,0));
             if (block.Fertility <= 0)
             {
                 return false;
             }
             block = blockAccessor.GetBlock(pos);
-            return !block.SideSolid.Any();
+            return !block.SideSolid.OnSide(BlockFacing.UP);
         }
 
         public override void OnBlockBroken(IWorldAccessor world, BlockPos pos, IPlayer byPlayer, float dropQuantityMultiplier = 1f)
@@ -154,7 +153,7 @@ namespace AtWatersEdge.Blocks
             if (this.Variant["state"] == "growing")
             {
                 return new WorldInteraction[] {
-                new WorldInteraction()
+                new()
                 {
                     ActionLangCode = "atwatersedge:blockhelp-growing-reeds-harvest"
                 }

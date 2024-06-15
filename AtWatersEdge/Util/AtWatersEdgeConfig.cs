@@ -15,6 +15,7 @@ namespace AtWatersEdge.Util
         public double papyrusSproutingToHarvestable = 66;
         public double papyrusHarvestableToFullGrown = 132;
         public bool useDaysPerMonthmod = true;
+        public bool allowPlantOnLand = true;
 
         public AtWatersEdgeConfig()
         { }
@@ -32,6 +33,7 @@ namespace AtWatersEdge.Util
             defaultConfig.papyrusSproutingToHarvestable = 66;
             defaultConfig.papyrusHarvestableToFullGrown = 132;
             defaultConfig.useDaysPerMonthmod = true;
+            defaultConfig.allowPlantOnLand = true;
 
             return defaultConfig;
         }

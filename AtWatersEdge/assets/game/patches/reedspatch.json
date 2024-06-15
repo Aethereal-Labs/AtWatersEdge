@@ -10,13 +10,15 @@
     "op": "replace",
     "path": "/class",
     "value": "awereeditem",
-    "file": "game:itemtypes/resource/catttailroot.json"
+    "file": "game:itemtypes/resource/catttailroot.json",
+    "side": "server"
   },
   {
     "op": "replace",
     "path": "/class",
     "value": "awereeditem",
-    "file": "game:itemtypes/resource/papyrusroot.json"
+    "file": "game:itemtypes/resource/papyrusroot.json",
+    "side": "server"
   },
   {
     "op": "replace",
