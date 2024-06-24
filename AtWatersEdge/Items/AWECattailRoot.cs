@@ -22,17 +22,22 @@ namespace atwatersedge.Items
 			bool flag2 = false;
 			Block block = null;
 			string a = itemslot.Itemstack.Collectible.FirstCodePart(0);
-			if ((a == "halvedcattailroot" || a == "cattailroot") && flag)
+			if ((a == "halvedcattailroot") && flag)
 			{
 				block = this.api.World.GetBlock(new AssetLocation("atwatersedge", "tallplant-coopersreed-" + type + "-growing-free"));
 				flag2 = true;
 			}
-			else if ((a == "halvedpapyrusroot" || a == "papyrusroot") && flag)
+			else if ((a == "halvedpapyrusroot") && flag)
 			{
 				block = this.api.World.GetBlock(new AssetLocation("atwatersedge", "tallplant-papyrus-" + type + "-growing-free"));
 				flag2 = true;
 			}
-			if (!flag2)
+            else if ((a == "halvedtuleroot") && flag)
+            {
+                block = this.api.World.GetBlock(new AssetLocation("atwatersedge", "tallplant-tule-" + type + "-growing-free"));
+                flag2 = true;
+            }
+            if (!flag2)
 			{
 				//base.OnHeldInteractStart(itemslot, byEntity, blockSel, entitySel, firstEvent, ref handHandling);
 				return;

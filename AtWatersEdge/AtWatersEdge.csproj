@@ -89,6 +89,9 @@
     <None Update="assets\atwatersedge\itemtypes\resources\halvedcattailroot.json">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
+    <None Update="assets\atwatersedge\itemtypes\resources\halvedtuleroot.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
     <None Update="assets\atwatersedge\itemtypes\resources\halvedpapyrusroot.json">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
@@ -98,7 +101,13 @@
     <None Update="assets\atwatersedge\recipes\grid\halvedcattailroot.json">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
+    <None Update="assets\atwatersedge\recipes\grid\halvedtuleroot.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
     <None Update="assets\atwatersedge\recipes\grid\halvedpapyrusroot.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="assets\atwatersedge\shapes\block\plant\reedpapyrus\tule-harvested.json">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
     <None Update="assets\atwatersedge\textures\block\plant\flower\petal\coopersreed-growing1.png">
@@ -119,10 +128,10 @@
     <None Update="assets\atwatersedge\textures\items\halvedpapyrusroot.png">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
-    <None Update="assets\atwatersedge\textures\items\resource\cookedhalvedcattailroot.png">
+    <None Update="assets\atwatersedge\textures\items\halvedtuleroot.png">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
-    <None Update="assets\atwatersedge\textures\items\resource\cookedhalvedpapyrusroot.png">
+    <None Update="assets\atwatersedge\textures\items\resource\cookedhalvedcattailroot.png">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
     <None Update="assets\game\patches\reedspatch.json">

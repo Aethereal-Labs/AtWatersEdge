@@ -11,6 +11,7 @@
     "name": "splitcattailroot",
     "width": 1,
     "height": 2,
+    "shapeless": true,
     "output": {
     "type": "Item", "code": "atwatersedge:halvedcattailroot", "quantity": 2},
     "side": "server"

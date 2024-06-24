@@ -1,3 +1,11 @@
+1.19-1.4.1
+- Corrected error where Tule was turning from growing into cattails.  Very strange indeed. Corrected by changing -{cover} to -land
+
+1.19-1.4.0
+- Added Tule Support, can now split the root, roast the split root, or plant the split root
+- Removed ability to plant whole Tule Roots.
+- Adjusted growth temperature range for reeds to match vanilla
+
 1.18-1.3.2
 - Updated to 1.18
 - Corrected shape file pointers

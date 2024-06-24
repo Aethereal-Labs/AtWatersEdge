@@ -65,7 +65,7 @@
 		"smeltedRatio": 1,
 		"smeltedStack": {
 			"type": "item",
-			"code": "vegetable-cookedhalvedpapyrusroot"
+			"code": "vegetable-cookedhalvedcattailroot"
 		},
 		"requiresContainer": false
 	}

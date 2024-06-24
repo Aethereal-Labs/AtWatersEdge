@@ -6,24 +6,31 @@
 			"climateColorMapForMap": "climatePlantTint", 
 			"seasonColorMapForMap": "seasonalFoliage",
 			"transientPropsByType": {
-			"*-coopersreed-*-growing-*": {
-      "convertFrom": "*-growing-{cover}",
-      "convertTo": "game:tallplant-coopersreed-{habitat}-harvested-{cover}",
-      "inGameHours": "84",
-      "resetBelowTemperature": -8,
-      "stopBelowTemperature": 2
-    },
-			"*-papyrus-*-growing-*": {
-      "convertFrom": "*-papyrus-*-growing-{cover}",
-      "convertTo": "game:tallplant-papyrus-{habitat}-harvested-{cover}",
-      "inGameHours": "84",
-      "resetBelowTemperature": -8,
-      "stopBelowTemperature": 2
-    }
-	}
+				"*-coopersreed-*-growing-*": {
+				"convertFrom": "*-growing-{cover}",
+				"convertTo": "game:tallplant-coopersreed-{habitat}-harvested-{cover}",
+				"inGameHours": "84",
+				"resetBelowTemperature": -4,
+				"stopBelowTemperature": 2
+			},
+				"*-papyrus-*-growing-*": {
+				"convertFrom": "*-papyrus-*-growing-{cover}",
+				"convertTo": "game:tallplant-papyrus-{habitat}-harvested-{cover}",
+				"inGameHours": "84",
+				"resetBelowTemperature": 4,
+				"stopBelowTemperature": 6
+			},
+				"*-tule-*-growing-*": {
+				"convertFrom": "*-tule-*-growing-{cover}",
+				"convertTo": "game:tallplant-tule-land-harvested-free",
+				"inGameHours": "84",
+				"resetBelowTemperature": 0,
+				"stopBelowTemperature": 4
+			}
+		}
 	},
 	"variantgroups": [
-		{ "code": "type", "states": ["coopersreed", "papyrus"] },
+		{ "code": "type", "states": ["coopersreed", "papyrus", "tule"] },
 		{ "code": "habitat", "states": ["land", "water", "ice"] },
 		{ "code": "state", "states": ["growing"]},
 		{ "code": "cover", "states": ["free", "snow"] }
@@ -36,11 +43,12 @@
 	"shapeByType": {
 		"tallplant-papyrus-*-growing-*": { "base": "game:block/plant/reedpapyrus/papyrus-harvested" },		
 		"tallplant-papyrus-*": { "base": "game:block/plant/reedpapyrus/papyrus-medium", "alternates": [ { "base": "game:block/plant/reedpapyrus/papyrus-tall" } ] },
-		
+		"tallplant-tule-*-growing-*": { base: "atwatersedge:block/plant/reedpapyrus/tule-harvested", alternates: [ { base: "atwatersedge:block/plant/reedpapyrus/tule-harvested", rotateY: 15 }, { base: "atwatersedge:block/plant/reedpapyrus/tule-harvested" } ] },
 		"tallplant-coopersreed-*-growing-*": { "base": "game:block/plant/reedpapyrus/coopersreed-harvested1" }
 	},
 	"lod2shapeByType": {
-		"tallplant-coopersreed-*-growing-*": { "base": "game:block/plant/reedpapyrus/coopersreed-lod2-harvested" }
+		"tallplant-coopersreed-*-growing-*": { "base": "game:block/plant/reedpapyrus/coopersreed-lod2-harvested" },
+		"tallplant-tule-*": { base: "game:block/plant/reedpapyrus/tule-lod2" }
 	},
 	"drawtypeByType": {
 		"*-water-*": "JSONAndWater",
@@ -75,14 +83,13 @@
 	"randomizeRotations": true,
 	"texturesByType": {
 		"tallplant-papyrus-*": {
-			"northCross": { "base": "game:block/plant/flower/petal/{type}-{state}*" },
-			"southCross": { "base": "game:block/plant/flower/petal/{type}-{state}*" },
-			"northTintedCross": { "base": "game:block/plant/flower/stem/{type}-{state}*" },
-			"southTintedCross": { "base": "game:block/plant/flower/stem/{type}-{state}*" }
 		},
 		"tallplant-coopersreed-*": { 
-			"cobs1": { "base": "game:block/plant/reeds/lod2-1" },
-			"cobs2": { "base": "game:block/plant/reeds/lod2-2" }
+			"cobs1": { base: "game:block/plant/reeds/lod2-1" },
+			"cobs2": { base: "game:block/plant/reeds/lod2-2" }
+		},
+		"tallplant-tule-*-growing-*": {
+	    		"leaves": { "base": "game:block/plant/reeds/tule-harvested" }
 		}
 	},
 	"sideopaqueByType": {
@@ -155,6 +162,6 @@
 	"scale": 0.65
 	},
 	"dropsByType": {
-		"*": [ { type: "item", code: "game:cattailtops", "quantity": {"avg": 0}} ]
+		"*": []
 	}
 }

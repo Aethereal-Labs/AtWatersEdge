@@ -6,25 +6,17 @@
 		"atwatersedge:*-cookedhalvedpapyrusroot": {},
 	},
 	variantgroups: [
-		{ code: "type", states: ["cookedhalvedcattailroot","cookedhalvedpapyrusroot"]},
+		{ code: "type", states: ["cookedhalvedcattailroot"]},
 	],
 	texturebytype: {
-		"*-cookedhalvedcattailroot": {  base: "atwatersedge:items/resource/cookedhalvedcattailroot" },
-		"*-cookedhalvedpapyrusroot": { base: "atwatersedge:items/resource/cookedhalvedpapyrusroot" }
+		"*": {  base: "atwatersedge:items/resource/cookedhalvedcattailroot" }
 	},
 	creativeinventory: { "general": ["*"], "items": ["*"] },
 	nutritionPropsByType: {
 		"*": { satiety: 50, foodcategory: "Vegetable" },
 	},
 	transitionablePropsByType: {
-		"*-cookedhalvedcattailroot": [{
-			type: "Perish",
-			freshHours: { avg: 48 },
-			transitionHours: { avg: 18 },
-			transitionedStack: { type: "item", code: "game:rot" },
-			transitionRatio: 0.25
-		}],
-		"*-cookedhalvedpapyrusroot": [{
+		"*": [{
 			type: "Perish",
 			freshHours: { avg: 48 },
 			transitionHours: { avg: 18 },
@@ -33,38 +25,23 @@
 		}]
 	},
 	materialDensity: 600,
-	guiTransformByType: {
-		"*-cookedhalvedcattailroot": {
-			translation: { x: 0, y: 0, z: 0 },
-			rotation: { x: 43, y: 166, z: 98 },
-			origin: { x: 0.53, y: 0.43, z: 0.55 },
-			scale: 1
-		},
-		"*-cookedhalvedpapyrusroot": {
-			translation: { x: 0, y: 0, z: 0 },
-			rotation: { x: -15, y: 27, z: 53 },
-			origin: { x: 0.51, y: 0.56, z: 0.43 },
-			scale: 0.75
-		},
+	guiTransform: {
+		translation: { x: -4, y: 0, z: 0 },
+		rotation: { x: -5, y: 164, z: 95 },
+		origin: { x: 0.5299, y: 0.43, z: 0.55 },
+		scale: 1.5
+	},
 	fpHandTransformByType: {
-		
-		"*-cookedhalvedcattailroot": {
+		"*": {
 			translation: { x: 0.15, y: -0.2, z: 0 },
 			rotation: { x: 155, y: -87, z: -30 },
 			scale: 1
-		},
-		"*-cookedhalvedpapyrusroot": {
-			translation: { x: 0.45, y: 0.6, z: -0.4 },
-			rotation: { x: -25, y: -94, z: 180 },
-			origin: { x: 0.5, y: 0, z: 0.5 },
-			scale: 0.75
-		},
+		}
+	},
 		groundTransformByType: {
 		"*-cookedhalvedcattailroot": {
-			scale: 1
-		},
-		"*-cookedhalvedpapyrusroot": {
-			scale: 0.75
-	}
+			scale: 2
+		}
 	}
 }
+	

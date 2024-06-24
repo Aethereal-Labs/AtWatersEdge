@@ -9,6 +9,7 @@
   "name": "splitpapyrusroot",
     "width": 1,
     "height": 2,
+    "shapeless": true,
     "output": {
       "type": "Item",
       "code": "atwatersedge:halvedpapyrusroot",
