@@ -1,3 +1,8 @@
+1.19-1.5.0
+- Updated Config process to ensure clients are server compliant
+- Changed atwatersedge config location to atwatersedge/atwatersedge_config to bring into compliance with future Aetherial Lab mod config standards.
+	- Delete your modconfig/atwatersedge config, update to match.
+
 1.19-1.4.1
 - Corrected error where Tule was turning from growing into cattails.  Very strange indeed. Corrected by changing -{cover} to -land
 

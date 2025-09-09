@@ -148,4 +148,8 @@
     </None>
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="assets\atwatersedge\shapes\items\roots\" />
+  </ItemGroup>
+
 </Project>

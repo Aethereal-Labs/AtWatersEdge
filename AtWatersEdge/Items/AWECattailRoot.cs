@@ -1,4 +1,4 @@
-﻿using AtWatersEdge.Util;
+﻿using AtWatersEdge.Util.Config;
 using System;
 using Vintagestory.API.Client;
 using Vintagestory.API.Common;
@@ -7,8 +7,8 @@ using Vintagestory.GameContent;
 
 namespace atwatersedge.Items
 {
-	// Token: 0x0200000C RID: 12
-	public class AWECattailRoot : ItemCattailRoot
+    // Token: 0x0200000C RID: 12
+    public class AWECattailRoot : ItemCattailRoot
 	{
 		public override void OnHeldInteractStart(ItemSlot itemslot, EntityAgent byEntity, BlockSelection blockSel, EntitySelection entitySel, bool firstEvent, ref EnumHandHandling handHandling)
 		{

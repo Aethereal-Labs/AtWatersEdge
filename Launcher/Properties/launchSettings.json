@@ -3,7 +3,7 @@
     "Launcher": {
       "commandName": "Executable",
       "executablePath": "C:\\Users\\vinte\\AppData\\Roaming\\Vintagestory\\1.19\\Vintagestory.exe",
-      "commandLineArgs": "--addModPath=\"C:\\Users\\vinte\\source\\repos\\AtWatersEdge\\AtWatersEdge\\bin\\Debug\" --addOrigin=\"C:\\Users\\vinte\\source\\repos\\AtWatersEdge\\AtWatersEdge\\assets\"",
+      "commandLineArgs": "--dataPath \"%appdata%/VintagestoryData_Modding\" --addModPath=\"C:\\Users\\vinte\\source\\repos\\AtWatersEdge\\AtWatersEdge\\bin\\Debug\" --addOrigin=\"C:\\Users\\vinte\\source\\repos\\AtWatersEdge\\AtWatersEdge\\assets\"",
       "workingDirectory": "C:\\Users\\vinte\\AppData\\Roaming\\Vintagestory\\1.19\\",
       "nativeDebugging": false
     }

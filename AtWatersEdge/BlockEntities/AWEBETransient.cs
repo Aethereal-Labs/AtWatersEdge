@@ -1,4 +1,4 @@
-﻿using AtWatersEdge.Util;
+﻿using AtWatersEdge.Util.Config;
 using System;
 using System.Collections.Generic;
 using System.Text;
