@@ -1,7 +1,8 @@
 {
 	"code": "halvedpapyrusroot",
 	"class": "awereeditem",
-	"texture": { "base": "atwatersedge:items/halvedpapyrusroot" },
+	"texture": { "base": "game:item/resource/reeds" },
+	"shape": {"base": "atwatersedge:items/roots/papyrus-root-half"},
 	"creativeinventory": {
 		"general": [ "*" ],
 		"items": [ "*" ]
@@ -15,48 +16,28 @@
 			transitionedStack: { type: "item", code: "game:rot" },
 			transitionRatio: 0.55
 		}],
-	"guiTransform": {
-		"rotation": {
-			"x": -3,
-			"y": 35,
-			"z": -154
-		},
-		"origin": {
-			"x": 0.5,
-			"y": 0.5,
-			"z": 0.5
-		},
-		"scale": 1.00
+		guiTransform: {
+		translation: { x: 3, y: 3.4, z: 0 },
+		rotation: { x: -137, y: 155, z: -45 },
+		origin: { x: 0.5, y: 0.5, z: 0.5 },
+		scale: 2.89
 	},
-	"fpHandTransform": {
-		"translation": {
-			"x": 0,
-			"y": -0.2,
-			"z": 0
-		},
-		"rotation": {
-			"x": -45,
-			"y": 104,
-			"z": -33
-		},
-		"scale": 1.0
+	fpHandTransform: {
+		translation: { x: -1, y: -1.1, z: -1 },
+		rotation: { x: 7, y: 3, z: -88 },
+		scale: 0.5
 	},
-	"tpHandTransform": {
-		"translation": {
-			"x": -1,
-			"y": -1.1,
-			"z": -1
-		},
-		"rotation": {
-			"x": 7,
-			"y": 3,
-			"z": -88
-		},
-		"scale": 0.5
+	tpHandTransform: {
+		translation: { x: -1, y: -1.1, z: -1 },
+		rotation: { x: 7, y: 3, z: -88 },
+		scale: 0.5
 	},
-	"groundTransform": {
-		"scale": 1.0
-	},
+	 groundTransform: {
+    translation: { x: 0, y: 0, z: 0 },
+    rotation: { x: 90, y: 0, z: 0 },
+    origin: { x: 0.5, y: 0.5, z: 0.5299 },
+    scale: 3.6
+  },
 	"combustibleProps": {
 		"meltingPoint": 150,
 		"maxTemperature": 300,
@@ -65,7 +46,7 @@
 		"smeltedRatio": 1,
 		"smeltedStack": {
 			"type": "item",
-			"code": "vegetable-cookedhalvedcattailroot"
+			"code": "atwatersedge:vegetable-cookedhalvedcattailroot"
 		},
 		"requiresContainer": false
 	}

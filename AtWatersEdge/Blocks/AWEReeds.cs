@@ -14,8 +14,6 @@ namespace AtWatersEdge.Blocks
     class AWEReeds : BlockReeds
     {
         WorldInteraction[] interactions = null;
-        //string climateColorMapInt;
-        //string seasonColorMapInt;
 
         private int habitat = EnumReedsHabitat.Land;
 
@@ -66,7 +64,6 @@ namespace AtWatersEdge.Blocks
                 if (CanPlantStay(world.BlockAccessor, blockSel.Position))
                 {
                     world.BlockAccessor.SetBlock(blockToPlace.BlockId, blockSel.Position);
-                    //JsonObject blockAttr = world.BlockAccessor.GetBlock(blockSel.Position, 1).Attributes["transientProps"]["inGameHours"];
                     return true;
                 }
                 else
@@ -79,13 +76,6 @@ namespace AtWatersEdge.Blocks
 
             return false;
         }
-
-        public override bool TryPlaceBlockForWorldGen(IBlockAccessor blockAccessor, BlockPos pos, BlockFacing onBlockFace, LCGRandom worldGenRand)
-        {
-            return this.CanPlantStay(blockAccessor, pos) && base.TryPlaceBlockForWorldGen(blockAccessor, pos, onBlockFace, worldGenRand);
-        }
-
-
 
         public override bool CanPlantStay(IBlockAccessor blockAccessor, BlockPos pos)
         {
@@ -102,6 +92,7 @@ namespace AtWatersEdge.Blocks
             }
             block = blockAccessor.GetBlock(pos);
             return !block.SideSolid.OnSide(BlockFacing.UP);
+            base.CanPlantStay(blockAccessor, pos);
         }
 
         public override void OnBlockBroken(IWorldAccessor world, BlockPos pos, IPlayer byPlayer, float dropQuantityMultiplier = 1f)
@@ -129,6 +120,7 @@ namespace AtWatersEdge.Blocks
                 }
 
                 world.PlaySoundAt(Sounds.GetBreakSound(byPlayer), pos.X, pos.Y, pos.Z, byPlayer);
+                base.OnBlockBroken(world, pos, byPlayer, dropQuantityMultiplier = 1f);
             }
 
             if (byPlayer != null && Variant["state"] == "normal" && (byPlayer.InventoryManager.ActiveTool == EnumTool.Knife || byPlayer.InventoryManager.ActiveTool == EnumTool.Sickle || byPlayer.InventoryManager.ActiveTool == EnumTool.Scythe))

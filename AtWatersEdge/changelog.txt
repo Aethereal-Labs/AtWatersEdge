@@ -1,4 +1,9 @@
 
+1.21-1.5.1
+- Cleaned up some unnecessary code and checks.
+- Improved models and textures for halved roots and cooked halved roots.
+- Reworked Transforms for the same.
+
 1.19-1.5.0
 - Updated Config process to ensure clients are server compliant
 - Changed atwatersedge config location to atwatersedge/atwatersedge_config to bring into compliance with future Aetherial Lab mod config standards.

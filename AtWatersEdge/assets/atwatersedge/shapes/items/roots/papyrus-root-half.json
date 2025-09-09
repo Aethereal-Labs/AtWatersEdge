@@ -1,0 +1,117 @@
+{
+	"editor": {
+		"allAngles": true,
+		"entityTextureMode": false
+	},
+	"textureWidth": 16,
+	"textureHeight": 16,
+	"textureSizes": {
+	},
+	"textures": {
+		"reeds": "game:item/resource/reeds"
+	},
+	"elements": [
+		{
+			"name": "origin",
+			"from": [ 8.0, 0.0, 8.0 ],
+			"to": [ 8.0, 0.0, 8.0 ],
+			"rotationOrigin": [ 8.0, 0.0, 8.0 ],
+			"faces": {
+			},
+			"children": [
+				{
+					"name": "Stalk",
+					"from": [ -0.5, 12.0, -0.5 ],
+					"to": [ 0.5, 16.0, 0.0 ],
+					"rotationOrigin": [ 2.0, 8.0, 0.0 ],
+					"faces": {
+						"north": { "texture": "#reeds", "uv": [ 2.0, 0.5, 3.0, 4.5 ] },
+						"east": { "texture": "#reeds", "uv": [ 4.0, 1.0, 4.5, 5.0 ] },
+						"south": { "texture": "#reeds", "uv": [ 4.0, 1.5, 5.0, 5.5 ] },
+						"west": { "texture": "#reeds", "uv": [ 2.5, 2.5, 3.0, 6.5 ] },
+						"up": { "texture": "#reeds", "uv": [ 3.5, 1.5, 4.5, 2.0 ] }
+					},
+					"children": [
+						{
+							"name": "Stalktop1",
+							"from": [ 0.0, 4.0, 0.0 ],
+							"to": [ 0.5, 5.0, 0.5 ],
+							"rotationOrigin": [ 0.0, 4.0, 0.0 ],
+							"faces": {
+								"north": { "texture": "#reeds", "uv": [ 5.5, 3.0, 6.0, 4.0 ] },
+								"east": { "texture": "#reeds", "uv": [ 4.0, 1.0, 4.5, 2.0 ] },
+								"south": { "texture": "#reeds", "uv": [ 4.0, 3.0, 4.5, 4.0 ] },
+								"west": { "texture": "#reeds", "uv": [ 1.5, 4.0, 2.0, 5.0 ] },
+								"up": { "texture": "#reeds", "uv": [ 4.5, 0.0, 5.0, 0.5 ] }
+							}
+						},
+						{
+							"name": "Root",
+							"from": [ -0.8, -6.7, -0.5 ],
+							"to": [ 1.2, -1.7, 0.5 ],
+							"rotationOrigin": [ 0.2, -2.7, 0.5 ],
+							"rotationZ": 6.0,
+							"faces": {
+								"north": { "texture": "#reeds", "uv": [ 9.0, 0.0, 11.0, 5.0 ] },
+								"east": { "texture": "#reeds", "uv": [ 8.5, 0.0, 9.5, 5.0 ] },
+								"south": { "texture": "#reeds", "uv": [ 9.5, 12.5, 14.5, 14.5 ], "rotation": 90 },
+								"west": { "texture": "#reeds", "uv": [ 9.0, 0.0, 10.0, 5.0 ] },
+								"up": { "texture": "#reeds", "uv": [ 13.5, 4.0, 15.5, 5.0 ] },
+								"down": { "texture": "#reeds", "uv": [ 8.0, 4.0, 10.0, 5.0 ] }
+							},
+							"children": [
+								{
+									"name": "RootStalk",
+									"from": [ 0.35, 4.6, 0.35 ],
+									"to": [ 1.75, 7.6, 1.05 ],
+									"rotationOrigin": [ 1.0, 4.6, 1.0 ],
+									"rotationZ": -11.0,
+									"faces": {
+										"north": { "texture": "#reeds", "uv": [ 14.0, 2.0, 15.0, 5.0 ] },
+										"east": { "texture": "#reeds", "uv": [ 13.5, 1.5, 14.0, 4.5 ] },
+										"south": { "texture": "#reeds", "uv": [ 11.5, 13.0, 14.5, 14.0 ], "rotation": 90 },
+										"west": { "texture": "#reeds", "uv": [ 13.0, 2.0, 13.5, 5.0 ] },
+										"up": { "texture": "#reeds", "uv": [ 14.5, 0.5, 15.5, 1.0 ] }
+									}
+								},
+								{
+									"name": "RootDown",
+									"from": [ -0.3, 0.4, -0.31 ],
+									"to": [ 2.3, 2.4, 0.99 ],
+									"rotationOrigin": [ 1.0, 4.4, 1.1 ],
+									"faces": {
+										"north": { "texture": "#reeds", "uv": [ 8.5, 2.5, 11.0, 4.5 ] },
+										"east": { "texture": "#reeds", "uv": [ 8.5, 3.5, 9.5, 5.5 ] },
+										"south": { "texture": "#reeds", "uv": [ 9.0, 4.0, 11.5, 6.0 ] },
+										"west": { "texture": "#reeds", "uv": [ 8.5, 4.0, 9.5, 6.0 ] },
+										"down": { "texture": "#reeds", "uv": [ 9.5, 4.5, 12.0, 5.5 ] }
+									}
+								},
+								{
+									"name": "hair1",
+									"from": [ -1.0, -4.0, 1.1 ],
+									"to": [ 3.0, 1.0, 1.1 ],
+									"rotationOrigin": [ 1.0, 1.0, 1.0 ],
+									"rotationZ": -22.0,
+									"faces": {
+										"south": { "texture": "#reeds", "uv": [ 0.5, 11.0, 4.5, 16.0 ] }
+									}
+								},
+								{
+									"name": "hair2",
+									"from": [ -1.0, -5.0, 1.0 ],
+									"to": [ 3.0, 1.0, 1.0 ],
+									"rotationOrigin": [ 1.0, 0.0, 1.0 ],
+									"rotationY": 25.0,
+									"rotationZ": 30.0,
+									"faces": {
+										"south": { "texture": "#reeds", "uv": [ 1.0, 8.5, 5.0, 14.5 ] }
+									}
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	]}
