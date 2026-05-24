@@ -119,7 +119,7 @@ namespace AtWatersEdge.Blocks
                     world.SpawnItemEntity(drop, new Vec3d(pos.X + 0.5, pos.Y + 0.5, pos.Z + 0.5), null);
                 }
 
-                world.PlaySoundAt(Sounds.GetBreakSound(byPlayer), pos.X, pos.Y, pos.Z, byPlayer);
+                world.PlaySoundAt(Sounds.GetBreakSound(byPlayer), pos.X, pos.Y, pos.Z, 1);
                 base.OnBlockBroken(world, pos, byPlayer, dropQuantityMultiplier = 1f);
             }
 

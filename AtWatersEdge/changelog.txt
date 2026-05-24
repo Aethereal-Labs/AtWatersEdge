@@ -1,4 +1,7 @@
 
+1.22-v2.0.0
+- Updated to 1.22
+
 1.21-1.5.1
 - Cleaned up some unnecessary code and checks.
 - Improved models and textures for halved roots and cooked halved roots.

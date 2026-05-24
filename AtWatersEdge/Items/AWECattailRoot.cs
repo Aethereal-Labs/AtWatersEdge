@@ -53,7 +53,7 @@ namespace atwatersedge.Items
 			string text = "";
 			if (block.TryPlaceBlock(byEntity.World, player, itemslot.Itemstack, blockSel, ref text))
 			{
-				byEntity.World.PlaySoundAt(block.Sounds.GetBreakSound(player), (double)blockSel.Position.X + 0.5, (double)blockSel.Position.Y + 0.5, (double)blockSel.Position.Z + 0.5, player, true, 32f, 1f);
+				byEntity.World.PlaySoundAt(block.Sounds.Break.Location, (double)blockSel.Position.X + 0.5, (double)blockSel.Position.Y + 0.5, (double)blockSel.Position.Z + 0.5, player, true, 32f, 1f);
 				itemslot.TakeOut(1);
 				itemslot.MarkDirty();
 				handHandling = EnumHandHandling.PreventDefaultAction;

@@ -1,26 +1,26 @@
 {
-		"code": "tallplant",
-		"class": "awereeds",
-		"entityClass": "awebetransient",
-		"attributes": {
-			"climateColorMapForMap": "climatePlantTint", 
-			"seasonColorMapForMap": "seasonalFoliage",
-			"transientPropsByType": {
-				"*-coopersreed-*-growing-*": {
+	"code": "tallplant",
+	"class": "awereeds",
+	"entityClass": "awebetransient",
+	"attributes": {
+		"climateColorMapForMap": "climatePlantTint",
+		"seasonColorMapForMap": "seasonalFoliage",
+		"transientPropsByType": {
+			"*-coopersreed-*-growing-*": {
 				"convertFrom": "*-growing-{cover}",
 				"convertTo": "game:tallplant-coopersreed-{habitat}-harvested-{cover}",
 				"inGameHours": "84",
 				"resetBelowTemperature": -4,
 				"stopBelowTemperature": 2
 			},
-				"*-papyrus-*-growing-*": {
+			"*-papyrus-*-growing-*": {
 				"convertFrom": "*-papyrus-*-growing-{cover}",
 				"convertTo": "game:tallplant-papyrus-{habitat}-harvested-{cover}",
 				"inGameHours": "84",
 				"resetBelowTemperature": 4,
 				"stopBelowTemperature": 6
 			},
-				"*-tule-*-growing-*": {
+			"*-tule-*-growing-*": {
 				"convertFrom": "*-tule-*-growing-{cover}",
 				"convertTo": "game:tallplant-tule-land-harvested-free",
 				"inGameHours": "84",
@@ -30,28 +30,51 @@
 		}
 	},
 	"variantgroups": [
-		{ "code": "type", "states": ["coopersreed", "papyrus", "tule"] },
-		{ "code": "habitat", "states": ["land", "water", "ice"] },
-		{ "code": "state", "states": ["growing"]},
-		{ "code": "cover", "states": ["free", "snow"] }
+		{
+			"code": "type",
+			"states": [ "coopersreed", "papyrus", "tule" ]
+		},
+		{
+			"code": "habitat",
+			"states": [ "land", "water", "ice" ]
+		},
+		{
+			"code": "state",
+			"states": [ "growing" ]
+		},
+		{
+			"code": "cover",
+			"states": [ "free", "snow" ]
+		}
 	],
-	"allowedVariants": [ 
-		"*-land-*", 
+	"allowedVariants": [
+		"*-land-*",
 		"*-water-growing-free",
 		"*-ice-growing-free"
 	],
 	"shapeByType": {
-		"tallplant-papyrus-*-growing-*": { "base": "game:block/plant/reedpapyrus/papyrus-harvested" },		
-		"tallplant-papyrus-*": { "base": "game:block/plant/reedpapyrus/papyrus-medium", "alternates": [ { "base": "game:block/plant/reedpapyrus/papyrus-tall" } ] },
-		"tallplant-tule-*-growing-*": { base: "atwatersedge:block/plant/reedpapyrus/tule-harvested", alternates: [ { base: "atwatersedge:block/plant/reedpapyrus/tule-harvested", rotateY: 15 }, { base: "atwatersedge:block/plant/reedpapyrus/tule-harvested" } ] },
+		"tallplant-papyrus-*-growing-*": { "base": "game:block/plant/reedpapyrus/papyrus-harvested" },
+		"tallplant-papyrus-*": {
+			"base": "game:block/plant/reedpapyrus/papyrus-medium",
+			"alternates": [ { "base": "game:block/plant/reedpapyrus/papyrus-tall" } ]
+		},
+		"tallplant-tule-*-growing-*": {
+			"base": "atwatersedge:block/plant/reedpapyrus/tule-harvested",
+			"alternates": [
+				{
+					"base": "atwatersedge:block/plant/reedpapyrus/tule-harvested",
+					"rotateY": 15
+				},
+				{ "base": "atwatersedge:block/plant/reedpapyrus/tule-harvested" }
+			]
+		},
 		"tallplant-coopersreed-*-growing-*": { "base": "game:block/plant/reedpapyrus/coopersreed-harvested1" }
 	},
 	"lod2shapeByType": {
 		"tallplant-coopersreed-*-growing-*": { "base": "game:block/plant/reedpapyrus/coopersreed-lod2-harvested" },
-		"tallplant-tule-*": { base: "game:block/plant/reedpapyrus/tule-lod2" }
+		"tallplant-tule-*": { "base": "game:block/plant/reedpapyrus/tule-lod2" }
 	},
 	"drawtypeByType": {
-		"*-water-*": "JSONAndWater",
 		"*-snow": "JSONAndSnowLayer",
 		"*": "JSON"
 	},
@@ -60,15 +83,15 @@
 	},
 	"renderpassByType": {
 		"*-water-*": "liquid",
-		"*": "OpaqueNoCull",
+		"*": "OpaqueNoCull"
 	},
 	"matterstateByType": {
 		"*-water-*": "liquid",
-		"*": "solid",
+		"*": "solid"
 	},
 	"blockmaterialByType": {
 		"*-ice-*": "ice",
-		"*-water-*": "liquid",
+		"*-water-*": "water",
 		"*": "plant"
 	},
 	"faceCullModeByType": {
@@ -79,30 +102,37 @@
 	"liquidLevelByType": {
 		"*-water-*": 7
 	},
+	"renderpass": "OpaqueNoCull",
+	"matterstate": "solid",
+	"blockmaterial": "plant",
+	"faceCullMode": "NeverCull",
 	"randomDrawOffset": true,
 	"randomizeRotations": true,
 	"texturesByType": {
 		"tallplant-papyrus-*": {
 		},
-		"tallplant-coopersreed-*": { 
-			"cobs1": { base: "game:block/plant/reeds/lod2-1" },
-			"cobs2": { base: "game:block/plant/reeds/lod2-2" }
+		"tallplant-coopersreed-*": {
+			"cobs1": { "base": "game:block/plant/reeds/lod2-1" },
+			"cobs2": { "base": "game:block/plant/reeds/lod2-2" }
 		},
 		"tallplant-tule-*-growing-*": {
-	    		"leaves": { "base": "game:block/plant/reeds/tule-harvested" }
+			"leaves": { "base": "game:block/plant/reeds/tule-harvested" }
 		}
 	},
 	"sideopaqueByType": {
-		"*-snow": { "all": false, down: true },
+		"*-snow": {
+			"all": false,
+			"down": true
+		},
 		"*": { "all": false }
 	},
 	"sidesolidByType": {
 		"*-ice-*": { "all": true },
-		"*": { all : false }
+		"*": { "all": false }
 	},
 	"emitsideaoByType": {
 		"*-water-*": { "all": true },
-		"*": { "all": false },
+		"*": { "all": false }
 	},
 	"sideao": { "all": true },
 	"replaceable": 3000,
@@ -113,14 +143,22 @@
 	"resistance": 1,
 	"collisionboxByType": {
 		"*-land-*": null,
-		"*-water-*": null,
+		"*-water-*": null
 	},
 	"selectionbox": {
-		"x1": 0, "y1": 0, "z1": 0,
-		"x2": 1, "y2": 1, "z2": 1
+		"x1": 0,
+		"y1": 0,
+		"z1": 0,
+		"x2": 1,
+		"y2": 1,
+		"z2": 1
 	},
 	"guitransform": {
-		"rotation": { x: 0, y: 0, z: 0 }
+		"rotation": {
+			"x": 0,
+			"y": 0,
+			"z": 0
+		}
 	},
 	"soundsByType": {
 		"*-ice-*": {
@@ -148,18 +186,30 @@
 		"*-ice-*": { "zOffset": 1 }
 	},
 	"dragMultiplierByType": {
-		"*-ice": 0.02,
+		"*-ice": 0.02
 	},
 	"frostable": true,
 	"combustibleProps": {
-	"burnTemperature": 600,
-	"burnDuration": 10,
+		"burnTemperature": 600,
+		"burnDuration": 10
 	},
 	"guiTransform": {
-	"translation": { x: 0, y: -1.5, z: 0 },
-	"rotation": { x: 0, y: 0, z: 0 },
-	"origin": { x: 0.5, y: 1.2, z: 0.5 },
-	"scale": 0.65
+		"translation": {
+			"x": 0,
+			"y": -1.5,
+			"z": 0
+		},
+		"rotation": {
+			"x": 0,
+			"y": 0,
+			"z": 0
+		},
+		"origin": {
+			"x": 0.5,
+			"y": 1.2,
+			"z": 0.5
+		},
+		"scale": 0.65
 	},
 	"dropsByType": {
 		"*": []
